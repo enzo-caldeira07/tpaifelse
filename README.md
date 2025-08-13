@@ -1,1 +1,3 @@
 # tpaifelse
+
+exercicios ifelse
